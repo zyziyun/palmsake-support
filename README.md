@@ -8,7 +8,7 @@ This page is public. Please don't post photos of hands or anything personal.
 
 **A line looks wrong or is missing.** Faint lines need light from the side. Avoid glare and shadows on the palm, then take another photo.
 
-**How do we play together?** On the first screen, tap Two or Group. Take a photo for each person, add names, then guess whose palm fits. With two people you can also lay one hand over the other.
+**How do we play together?** On the first screen, tap Two or Group. Take a photo for each person and add names. You'll see everyone's lines side by side. With two people you can also lay one hand over the other. There's a guessing game, too.
 
 **How do I compare saved hands?** Tap Compare and pick 2 to 6 photos. One person's photos show what changed. Different people's photos open the group page.
 
@@ -24,7 +24,7 @@ This page is public. Please don't post photos of hands or anything personal.
 
 **线不对，或者少了：** 避开反光和影子，让光从侧面来，再拍一张。
 
-**几个人一起玩：** 首页点“两个人”或“一群人”，每人拍一张，写上名字，再猜是谁。两个人还能把手叠着看。
+**几个人一起玩：** 首页点“两个人”或“一群人”，每人拍一张，写上名字，就能并排对比。两个人还能把手叠着看。想玩的话，再点“玩猜一猜”。
 
 **怎么对比：** 点“对比”，选 2 到 6 张。同一个人看变化，不同的人进多人那一页。
 
@@ -40,7 +40,7 @@ This page is public. Please don't post photos of hands or anything personal.
 
 **線がちがう、足りない：** 反射と影を避けて、横から光を当てて撮り直してみてください。
 
-**みんなで遊ぶ：** 最初の画面で「ふたり」か「みんな」を選び、ひとりずつ撮って名前を入れると、だれの手か当てて遊べます。
+**みんなで遊ぶ：** 最初の画面で「ふたり」か「みんな」を選び、ひとりずつ撮って名前を入れると、線をならべてくらべられます。だれの手か当てるゲームもあります。
 
 **写真をくらべる：** 「くらべる」を押して、2〜6枚選んでください。
 
@@ -56,7 +56,7 @@ This page is public. Please don't post photos of hands or anything personal.
 
 **손금이 다르거나 빠졌어요:** 빛 반사와 그림자를 피하고, 옆에서 빛이 들게 다시 찍어 보세요.
 
-**같이 놀기:** 첫 화면에서 ‘둘이서’나 ‘여럿이’를 누르고, 한 명씩 찍어 이름을 넣으면 누구 손인지 맞히며 놀 수 있어요.
+**같이 놀기:** 첫 화면에서 ‘둘이서’나 ‘여럿이’를 누르고, 한 명씩 찍어 이름을 넣으면 손금을 나란히 비교할 수 있어요. 누구 손인지 맞히는 게임도 있어요.
 
 **사진 비교하기:** ‘비교’를 누르고 2~6장을 고르세요.
 
